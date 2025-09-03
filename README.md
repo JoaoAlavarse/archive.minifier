@@ -17,7 +17,7 @@ https://github.com/JoaoAlavarse/archive.minifier.git
 ### 4. Change this line on the code
 
 ```py
-compactar_arquivo("archive.json", "compacted_archive.json")
+compact_archive("archive.txt", "compacted_archive.txt")
 ```
 
 ### 5. The first argument is the name of the archive you just put, the second argument is the name of the archive this function will return
